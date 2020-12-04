@@ -13,6 +13,23 @@ The RN-52 Bluetooth Module ([data sheet](https://ww1.microchip.com/downloads/en/
 Shown here is the EAGLE schematic of the RN-52 breakout board. 
 This breakout board makes use of the "Command Mode" of the RN-52 module, allowing it to be controlled over a UART connection by sending ASCII commands. 
 
+### Pins of Note
+
+<table>
+  <tr>
+    <th>Pin #</th>
+    <th>Pin Name</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>P2</td>
+    <td>GPIO2</td>
+    <td>Must be tied to GND through a 47k Resistor if not using USB interface
+  </tr>
+  <tr>
+  
+</table>
+
 
 ![connector pinout](https://i.imgur.com/acJiQiz.png)
 
